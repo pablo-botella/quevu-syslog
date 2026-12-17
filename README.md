@@ -1,5 +1,7 @@
 # quevu-syslog
 
+Writes a log to the system log, or reads the system log into one (Windows only for now).
+
 The log of the system, seen as what it is: a queue. Something can be
 written to it, and something can be read from it. Each side is a piece of
 its own, in a package of its own:
